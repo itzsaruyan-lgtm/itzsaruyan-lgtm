@@ -1,4 +1,10 @@
 <div align="center">
+  <img src="assets/banner.png" width="100%" alt="Saruyan - AI & Machine Learning Engineer">
+</div>
+
+<br>
+
+<div align="center">
 
 # Hi, I'm Saruyan 👋
 
@@ -11,7 +17,7 @@
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itzsaruyan-lgtm)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)]([YOUR_HACKERRANK_URL](https://www.hackerrank.com/profile/itzsaruyan))
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/itzsaruyan)
 
 </div>
 
@@ -80,7 +86,7 @@ real-world problems through technology.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/itzsaruyan-lgtm)
 
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank)]([[YOUR_HACKERRANK_URL]](https://www.hackerrank.com/profile/itzsaruyan))
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank)](https://www.hackerrank.com/profile/itzsaruyan)
 
 
 
