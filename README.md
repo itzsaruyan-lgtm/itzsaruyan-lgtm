@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="Saruyan - AI & Machine Learning Engineer">
+  <img src="banner.png" width="100%" alt="Saruyan - AI & Machine Learning Engineer">
 </div>
 
 <br>
